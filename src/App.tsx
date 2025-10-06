@@ -6,7 +6,7 @@ type User = {
   email: string;
   firstName: string;
   lastName: string;
-  avatar: string;
+  image: string;
 }
 
 function App() {
